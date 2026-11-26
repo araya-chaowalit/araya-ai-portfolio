@@ -2,7 +2,7 @@
 
 Professional portfolio of Araya Chaowalit, an Applied AI Engineer and telecommunications professional who combines network operations, systems engineering, and machine learning to solve practical business and engineering problems.
 
-[View Live Portfolio](https://araya-chaowalit.github.io/araya-ai-portfolio/telecom.html) · [LinkedIn](https://www.linkedin.com/in/araya-chaowalit/) · [GitHub Profile](https://github.com/araya-chaowalit)
+[View Live Portfolio](https://araya-chaowalit.github.io/araya-ai-portfolio/) · [LinkedIn](https://www.linkedin.com/in/araya-chaowalit/) · [GitHub Profile](https://github.com/araya-chaowalit)
 
 <p align="center">
   <img src="assets/images/araya-profile.png" alt="Araya Chaowalit" width="240">
