@@ -117,7 +117,7 @@ Certificate images and available completion dates are included in the portfolio.
 
 ```text
 araya-ai-portfolio/
-├── telecom.html         # Home, skills, professional background, and contact
+├── index.html         # Home, skills, professional background, and contact
 ├── projects.html       # Selected project overview
 ├── dermaglow.html      # DermaGlow case study
 ├── nlp-project.html    # Multilingual NLP case study
